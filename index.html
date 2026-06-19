@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Font Awesome -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> -->
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <img class="logo" src="images/nedladdning.png" alt="Restaurant logo">
+            <nav>
+                <ul>
+                    <li><a href="http://127.0.0.1:5502/index.html">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li>
+                        <a href="#" aria-label="Shopping cart">
+                            <i class="fa-solid fa-cart-plus"></i>
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+        </div>
+        <div>
+            <h1>It is not just food, it is an experience with Maria´s Dinner </h1>
+        </div>
+
+    </header>
+
+    <main class="main-content">
+        <!-- Dynamic menu items go here -->
+        <section>
+            <div id="menuSection"></div>
+            <div id="orderSection"></div>
+            <div id="thankSection"></div>
+        </section>
+        <section>
+
+        </section>
+
+    </main>
+
+    <div class="personDetails-modal" id="personDetails-modal">
+        <h5 class="enterDetails">Enter card details</h5>
+        <button class="personDetails-modal-close-btn" id="personDetails-modal-close-btn">X</button>
+        <div id="personDetails-modal-inner">
+        </div>
+    </div>
+    <footer class="footer">
+        <p>© 2026 Maria´s Dinner</p>
+    </footer>
+
+    <script src="index.js" type="module"></script>
+
+</body>
+
+</html>

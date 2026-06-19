@@ -1,0 +1,522 @@
+
+
+body {
+    min-height: 100vh;
+    background: #8B8B8B;
+    font-family: "DM Sans", sans-serif;
+    width: 100%;
+}
+
+
+header {
+    background-image: url("images/backgrounResto.avif");
+    background-size: cover;
+    background-position: center;
+    padding: 1em;
+    color: antiquewhite;
+    width: 100%;
+    border: 2px solid #16DB99;
+}
+
+.logo {
+    max-width: 200px;
+    width: 100%;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.logo:hover {
+
+    transform: scale(1.8);
+
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content {
+    flex: 1;
+    width: 80%;
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border: 2px solid yellow;
+}
+
+
+/*---------------------FOOD CARD---------- */
+
+.menu-item {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.menu-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.menu-item-content {
+    padding: 1em;
+}
+
+menu-item-title {
+    font-size: 1.5em;
+    font-weight: 700;
+    margin-bottom: 0.5em;
+}
+
+.menu-item-description {
+    margin-top: -1em;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1em;
+}
+
+.food-footer {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.food-price {
+
+    font-family: 1.5rem;
+    font-weight: 700;
+}
+
+.food-rating {
+    font-size: 1rem;
+    margin-bottom: 0.75em;
+}
+
+/* ----- TYPOGRAPHY ----- */
+h1 {
+    font-size: 2.5rem;
+    /*40/16*/
+    line-height: 1.1;
+    overflow-wrap: break-word;
+    color: antiquewhite;
+}
+
+h2 {
+    font-size: 2rem;
+    /*32/16*/
+    line-height: 1.2;
+    overflow-wrap: break-word;
+    color: antiquewhite;
+
+}
+
+h3 {
+
+    font-size: 1.75rem;
+    /*28/16*/
+    line-height: 1.3;
+    /* overflow-wrap: break-word; */
+    color: antiquewhite;
+}
+
+h4 {
+    font-size: 1.5rem;
+    /*24/16*/
+    line-height: 1.3;
+    overflow-wrap: break-word;
+    color: antiquewhite;
+}
+
+
+/* ----- LINKS ----- */
+
+a:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.complete-button {
+
+    height: 60px;
+    width: 100%;
+    max-width: 700px;
+    background-color: #16DB99;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+.personDetails-modal-close-btn {
+
+    position: absolute;
+    top: 2%;
+    right: 2%;
+    background-color: transparent;
+    border: 2px solid #555;
+    color: #555;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 14px;
+
+}
+
+#payButton {
+
+    height: 40px;
+    width: 100%;
+    max-width: 700px;
+    background-color: #16DB99;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+
+
+.selectedFood {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #CCCCCC;
+    border-radius: 50%;
+    background-color: white;
+    cursor: pointer;
+    /* transition:
+        background-color 0.2s ease,
+        color 0.2s ease; */
+}
+
+.selectedFood:hover {
+    background-color: black;
+    color: white;
+}
+
+
+
+/* ----- NAVIGATION ----- */
+
+header .container nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.25em;
+    padding: 0;
+    margin: 0 auto;
+    list-style-type: none;
+}
+
+
+.container {
+
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* ----- MEDIA QUERIES ----- */
+
+@media (max-width: 480px) {
+
+    header {
+        text-align: center;
+        padding: 1em;
+        color: antiquewhite;
+    }
+
+    header .container nav {
+        margin-top: 1.5em;
+    }
+
+    header .container nav ul {
+        flex-direction: column;
+    }
+
+    header .container nav a {
+        color: black;
+        background: antiquewhite;
+        border-radius: 8px;
+        font-weight: bold;
+        font-size: 1rem;
+        text-decoration: none;
+        display: block;
+    }
+
+}
+
+@media (min-width: 481px) {
+    
+    header .container {
+        margin-top: 20px;
+
+    }
+
+    header .container,
+    nav ul {
+        display: flex;
+    }
+
+    header .container {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav li {
+        margin-left: 1.25em;
+    }
+
+    header .container nav a {
+        font-size: clamp(1rem, 2vw, 1.5rem);
+        padding: 0 0.125em;
+        color: black;
+        background: antiquewhite;
+        border-radius: 8px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    h1 {
+        font-size: 3.25rem;
+        /*52/16*/
+        line-height: 1.2;
+        overflow-wrap: break-word;
+        color: antiquewhite;
+
+
+    }
+
+    h2 {
+        font-size: 2.75rem;
+        /*44/16*/
+        line-height: 1.25;
+        overflow-wrap: break-word;
+        color: antiquewhite;
+
+
+    }
+
+    h3 {
+        font-size: 2.25rem;
+        /*36/16*/
+        line-height: 1.3;
+        overflow-wrap: break-word;
+        color: antiquewhite;
+
+
+    }
+
+    h4 {
+        font-size: 1.875rem;
+        /*30/16*/
+        line-height: 1.3;
+        overflow-wrap: break-word;
+        color: antiquewhite;
+
+
+    }
+
+
+}
+
+@media(max-width: 768px) {
+
+    header .container {
+        margin-top: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.25em;
+    }
+
+    nav a {
+
+        font-size: 1rem;
+    }
+}
+
+.order-total {
+
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.product-image {
+
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.order-container {
+
+    max-width: 480px;
+    margin: auto;
+}
+
+.menu-order {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+}
+
+.product-details {
+
+    display: block;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.product-name {
+
+    font-size: 18px;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+.order-remove {
+    cursor: pointer;
+}
+
+
+.page-title {
+
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+.order-price {
+    margin-top: 14px;
+
+
+}
+
+.border {
+    border-bottom: 1px solid #dcdcdc;
+    color: #8B8B8B;
+    margin: 0 auto;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    width: 100%;
+    max-width: var(--max-width);
+
+
+}
+
+
+.order-items {
+
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-left: 0;
+
+
+}
+
+.order-total {
+
+    padding-top: 9px;
+    padding-left: 0;
+    margin-left: 0;
+    padding-bottom: 100px;
+
+}
+
+.footer {
+    background-image: url("images/backgrounResto.avif");
+    background-size: cover;
+    background-position: center;
+    color: antiquewhite;
+    text-align: center;
+    padding: 2rem;
+}
+
+
+/* =========================
+   MODAL
+========================= */
+
+/* modal */
+
+.personDetails-modal {
+    display: none;
+    position: fixed;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    top: 50%;
+    left: 50%;
+    border-radius: 8px;
+    background-color: #fff0ee;
+    transform: translate(-50%, -50%);
+    height: 320px;
+    width: 300px;
+
+}
+
+.enterDetails {
+    position: absolute;
+    top: -7px;
+    background-color: transparent;
+    color: #555;
+    padding: 2px 6px;
+    font-size: 14px;
+    align-items: center;
+    margin-bottom: 50px;
+    justify-content: center;
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 50px;
+    gap: 5px;
+    border-radius: 5px;
+    margin-bottom: 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+
+}
+
+
+.modalInput {
+
+    height: 40px;
+}
+
+.thanks {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 100%;
+    max-width: var(--max-width);
+    background-color: #ecfdf5;
+    color: #065f46;
+    border: none;
+    font-weight: bold;
+
+}
