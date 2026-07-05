@@ -76,7 +76,7 @@ function renderMenu() {
         </div>
         <div class="food-footer">
               <span class= "food-price">${foo.price}</span>
-              <button class="selectedFood" data-share="${foo.id}">+</button>
+              <button class="selectedFood" data-share="${foo.id}">+<span class="visually-hidden>Add pizza</span></button>
         <div>
     </div>    
 </div>
